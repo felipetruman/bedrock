@@ -1,5 +1,5 @@
 linkchecker==9.3 \
     --hash=sha256:ee0aa60de440fdcf8587ddebf1f691bc777a32d8d4f119beed63f405dc56176d
-requests==2.9.2 \
-    --hash=sha256:22a8c72dfc7fc18db1aca6784e97a638e9d09abe2cd387be473f88bd6dcba22f \
-    --hash=sha256:d8be941a08cf36e4f424ac76073eb911e5e646a33fcb3402e1642c426bf34682
+requests==2.33.0 \
+    --hash=sha256:3324635456fa185245e24865e810cecec7b4caf933d7eb133dcde67d48cee69b \
+    --hash=sha256:c7ebc5e8b0f21837386ad0e1c8fe8b829fa5f544d8df3b2253bff14ef29d7652
